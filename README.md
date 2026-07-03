@@ -67,25 +67,25 @@ I build production-ready web applications, AI-powered SaaS products, scalable RE
 ### Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,react-native,nextjs,js,html,css,tailwind"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind"/>
 </p>
 
 ### Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres"/>
 </p>
 
 ### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm"/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,figma,npm"/>
 </p>
 
 ### Currently Learning
 
 <p>
-<img src="https://skillicons.dev/icons?i=ts,postgres,docker,redis,aws"/>
+<img src="https://skillicons.dev/icons?i=kubernates,redis,aws"/>
 </p>
 
 ---
@@ -105,9 +105,8 @@ I build production-ready web applications, AI-powered SaaS products, scalable RE
 
 # 🎯 2026 Goals
 
-- Master TypeScript
-- Learn PostgreSQL & Prisma
-- Docker & AWS
+- Master Kubernates
+- AWS & Redis
 - Contribute to Open Source
 - Build a flagship AI SaaS product
 - Write technical blogs
@@ -118,7 +117,7 @@ I build production-ready web applications, AI-powered SaaS products, scalable RE
 
 - 🌐 Portfolio: https://buildwithmosarof.me
 - 💼 LinkedIn: https://www.linkedin.com/in/mosarof066
-- 📧 Email: mdmosarofhossain066@gmail.com
+- 📧 Email: contact@buildwithmosarof.me
 
 > *"Building software that solves real problems, one commit at a time."*
 
