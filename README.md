@@ -49,7 +49,7 @@ I build production-ready web applications, AI-powered SaaS products, scalable RE
 
 > AI-powered platform that converts PDF documents into concise summaries.
 
-**Stack:** React • Node.js • MongoDB • Clerk • Tailwind CSS • Zod
+**Stack:** React • React Native • Node.js • MongoDB • Clerk • Tailwind CSS • Zod
 
 - Secure authentication
 - AI document summarization
@@ -67,7 +67,7 @@ I build production-ready web applications, AI-powered SaaS products, scalable RE
 ### Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,react native,nextjs,js,html,css,tailwind"/>
+<img src="https://skillicons.dev/icons?i=react,react-native,nextjs,js,html,css,tailwind"/>
 </p>
 
 ### Backend
