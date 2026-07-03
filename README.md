@@ -56,9 +56,9 @@ I build production-ready web applications, AI-powered SaaS products, scalable RE
 - Responsive UI
 - REST APIs
 
-🔗 **Live:** https://buildwithmosarof.me *(replace)*
+🔗 **Live:** hhttps://synopsis-ai-blond.vercel.app
 
-💻 **Source:** https://github.com/dev-mosarof66 *(replace repo)*
+💻 **Source:** https://github.com/dev-mosarof66/synopsis-ai
 
 ---
 
