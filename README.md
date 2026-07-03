@@ -62,35 +62,12 @@ I build production-ready web applications, AI-powered SaaS products, scalable RE
 
 ---
 
-## 🎨 AI Icon Search
-
-Search and generate icons using AI.
-
-**Stack:** React • Node.js • MongoDB • Gemini API
-
-- AI Search
-- Instant Preview
-- Code Copy
-- Download Icons
-
----
-
-## 💻 AI Coding Learning Platform
-
-Interactive AI-powered coding platform.
-
-- Personalized lessons
-- REST API integration
-- Responsive design
-
----
-
 # 🛠 Tech Stack
 
 ### Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,js,html,css,tailwind"/>
+<img src="https://skillicons.dev/icons?i=react,react native,nextjs,js,html,css,tailwind"/>
 </p>
 
 ### Backend
