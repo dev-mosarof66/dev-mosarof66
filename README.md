@@ -10,7 +10,7 @@
   <a href="https://buildwithmosarof.me"><img src="https://img.shields.io/badge/Portfolio-Live-black?style=for-the-badge&logo=vercel"></a>
   <a href="https://github.com/dev-mosarof66"><img src="https://img.shields.io/badge/GitHub-dev--mosarof66-181717?style=for-the-badge&logo=github"></a>
   <a href="https://www.linkedin.com/in/mosarof066"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"></a>
-  <a href="mailto:mdmosarofhossain066@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="mailto:contact@buildwithmosarof.me"><img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
 ---
