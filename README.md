@@ -16,10 +16,6 @@ AI-powered exam preparation for the Bangladesh Civil Service: a large question b
 Graduate hiring and assessment platform with proctored online tests, AI-assisted writing and video interview assessment, and recruiter reporting.
 `React` `Node.js` `Express` `PostgreSQL`
 
-### [Synopsis AI](https://synopsis-ai-blond.vercel.app)
-Turns PDF documents into concise summaries. [Source code](https://github.com/dev-mosarof66/synopsis-ai)
-`Next.js` `Node.js` `MongoDB` `Clerk` `Tailwind CSS`
-
 ## Tech stack
 
 | Area | Tools |
